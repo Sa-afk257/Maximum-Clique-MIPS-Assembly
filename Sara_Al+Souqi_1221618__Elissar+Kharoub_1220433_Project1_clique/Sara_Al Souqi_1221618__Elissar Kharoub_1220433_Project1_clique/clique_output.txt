@@ -1,0 +1,4 @@
+
+Maximum clique size:2
+
+Vertices in maximum clique:1 2 
